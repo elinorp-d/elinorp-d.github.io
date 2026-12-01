@@ -18,6 +18,10 @@
   color: "#68448b"
   url: https://neurips.cc/
 
+"EACL 2027":
+  color: "#ed1c24"
+  url: https://2027.eacl.org/
+
 "ACL 2022":
   color: "#ed1c24"
   url: https://2022.aclweb.org/
